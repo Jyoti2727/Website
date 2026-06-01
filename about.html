@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TACIV</title>
+  <!--bootstrap cdn-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <!--own css-->
+  <link rel="" href="">
+  <link rel="" href="">
+
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand navbar-light bg-light ">
+      <div class="container-fluid">
+        <img src="photos/tacivlogo1.png" alt="TACIV" width="150" height="50">
+        <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-4">
+          <li><a href="homepage.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+
+
+
+        </ul>
+
+      </div>
+    </nav>
+
+  </header>
+  <main>
+    <h1 class="container mt-4 mb-4 container-fluid text-center ">About Us</h1>
+    <div class="card mb-3" style="max-width: 100%;">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="photos/services image.jpg" class="img-fluid rounded-start" alt="...">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body row align-items-center">
+            <h5 class="card-title">About Us</h5>
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+              content. This content is a little bit longer. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Praesentium non in ratione, nesciunt aliquid magnam a consectetur inventore similique, delectus, enim
+              nostrum voluptate suscipit!Quidem possimus natus praesentium laudantium nemo.</p>
+            <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section>
+
+      <h1 class="container mt-4 mb-4 container-fluid text-center ">Our Mission</h1>
+      <hr>
+      <div class="container mt-4 mb-4 ">
+        <div class="row align-items-center container-fluid text-center">
+          <div class="col-md-6">
+            <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-4">
+              <h1>Guiding Principles</h1>
+              <li>Reliability First</li>
+              <li>Hardware-Software Co-Design</li>
+              <li>Built for Testability</li>
+              <li>Clean, Maintainable Code</li>
+              <li>Power & Cost Optimization</li>
+              <li>Iterate Fast, Ship Right</li>
+            </ul>
+          </div>
+
+          <div class="col-md-6">
+            <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-4">
+
+              <h1>Core Values</h1>
+              <li>Reliability Over Everything</li>
+              <li>Precision & Attention to Detail</li>
+              <li>Ownership & Accountability</li>
+              <li>Transparency</li>
+              <li>Practical Innovation</li>
+              <li>Respect for Your Budget & Time</li>
+
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+  <footer class="py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+
+          <h2 class="text-center mb-4">Get in Touch</h2>
+
+          <form id="myForm" class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+
+            <div class="col-md-6">
+              <label for="inputEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="inputEmail" name="email" required>
+            </div>
+
+            <div class="col-12">
+              <label for="text" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="text" placeholder="Subject" name="text" required>
+            </div>
+
+            <div class="col-12">
+              <label for="text" class="form-label">Enter your message here </label>
+              <div class="form-floating">
+
+                <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                  name="floatingTextarea2" style="height: 100px" required></textarea>
+                <label for="floatingTextarea2">Your Message</label>
+              </div>
+            </div>
+
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-primary px-4">Submit Form</button>
+            </div>
+          </form>
+          <!-- FOOTER -->
+          <footer class="text-center mt-5 mb-4 muted-text">
+            © TACIV Enterprises
+          </footer>
+
+
+          <script>
+            document.getElementById('myForm').addEventListener("submit", async (e) => {
+              e.preventDefault();
+
+              const data = {
+                name: document.getElementById('name').value.trim(),
+                email: document.getElementById('inputEmail').value.trim(),
+                text: document.getElementById('text').value.trim(),
+                floatingTextarea2: document.getElementById('floatingTextarea2').value.trim()
+              };
+
+              try {
+                const res = await fetch('http://localhost:3000/post', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify(data)
+                });
+
+                const result = await res.json();
+
+                if (res.ok) {
+                  alert('Form submitted successfully!');
+                  document.getElementById('myForm').reset();
+                } else {
+                  alert(result.message || 'Something went wrong');
+                }
+              } catch (err) {
+                console.error(err);
+                alert('Server error. Check console.');
+              }
+            });
+          </script>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TACIV</title>
+  
+  <!--bootstrap cdn-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <!--own css-->
+  <link rel="" href="">
+  <link rel="" href="">
+  <style>
+    body {
+      background-color: white;
+      color: #111010;
+      font-family: Arial, sans-serif;
+    }
+
+    .section-title {
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .muted-text {
+      color: #2c2a2a;
+    }
+
+    .hero {
+      padding: 100px 0;
+    }
+
+    .glass-card {
+      background:#f6f6f7;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(24, 23, 23, 0.2);
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 6px 10px;
+      margin: 4px;
+      border-radius: 20px;
+      background: rgba(26, 25, 25, 0.05);
+      font-size: 13px;
+    }
+
+    .divider {
+      height: 1px;
+      background: rgba(255,255,255,0.08);
+      margin: 60px 0;
+    }
+
+    .cta {
+      background: #f6f6f7;
+      padding: 60px 20px;
+      border-radius: 12px;
+    }
+
+    .btn-custom {
+      background: #0da7e4;
+      color: #0c0a0a;
+      font-size: large;
+      border-radius: 8px;
+      padding: 10px 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+   <header>
+    <nav class="navbar navbar-expand navbar-light bg-light">
+      <div class="container-fluid">
+        <img src="photos/tacivlogo1.png" alt="TACIV" width="150" height="50">
+        <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-4">
+          <li><a href="homepage.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+      </ul>
+      
+     </div>
+    </nav>  
+    
+  </header>
+<!-- HERO -->
+<section class="hero container">
+  <div class="row align-items-center">
+    
+    <div class="col-md-6">
+      <h1 class="section-title">Engineering Capabilities</h1>
+      <p class="muted-text mt-3">
+        We design and develop embedded systems, firmware architectures,
+        and industrial-grade electronic solutions.
+      </p>
+
+      <a href="#" class="btn btn-custom mt-3 ">Contact Us</a>
+    </div>
+
+    <div class="col-md-6 mt-2 text-center">
+      <div class="glass-card p-5">
+        <p class="muted-text mb-0">[ Abstract Engineering Visual Placeholder ]</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="container divider"></div>
+
+<!-- DOMAINS -->
+<section class="container">
+  <h3 class="section-title mb-4">Domains We Work In</h3>
+
+  <div class="row g-3">
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>Embedded Systems</h5>
+        <p class="muted-text">STM32 / ESP32 / ARM Cortex<br>RTOS / Bare Metal</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>Display Systems</h5>
+        <p class="muted-text">TFT / OLED / LCD<br>LVGL / Touch UI</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>Communication</h5>
+        <p class="muted-text">UART / SPI / I2C<br>CAN / USB / Ethernet / BLE</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>Control Systems</h5>
+        <p class="muted-text">Motor control<br>Real-time systems</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>Data Acquisition</h5>
+        <p class="muted-text">ADC / Signal processing<br>Logging systems</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="glass-card p-3 h-100">
+        <h5>IoT Systems</h5>
+        <p class="muted-text">BLE / WiFi / RFID<br>Embedded networking</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="container divider"></div>
+
+<!-- TECHNOLOGIES -->
+<section class="container">
+  <h3 class="section-title mb-4">Technologies We Use</h3>
+
+  <h6>Microcontrollers</h6>
+  <span class="chip">STM32</span>
+  <span class="chip">ESP32</span>
+  <span class="chip">NXP</span>
+  <span class="chip">Nordic</span>
+
+  <h6 class="mt-4">Firmware & OS</h6>
+  <span class="chip">Bare Metal</span>
+  <span class="chip">FreeRTOS</span>
+  <span class="chip">Embedded Linux</span>
+
+  <h6 class="mt-4">Protocols</h6>
+  <span class="chip">UART</span>
+  <span class="chip">SPI</span>
+  <span class="chip">I2C</span>
+  <span class="chip">CAN</span>
+  <span class="chip">USB</span>
+  <span class="chip">Ethernet</span>
+
+  <h6 class="mt-4">Displays</h6>
+  <span class="chip">TFT</span>
+  <span class="chip">OLED</span>
+  <span class="chip">LCD</span>
+  <span class="chip">LVGL</span>
+
+  <h6 class="mt-4">Wireless</h6>
+  <span class="chip">BLE</span>
+  <span class="chip">WiFi</span>
+  <span class="chip">RFID</span>
+</section>
+
+<div class="container divider"></div>
+
+<!-- OUTCOMES -->
+<section class="container">
+  <h3 class="section-title mb-4">Engineering Outcomes</h3>
+
+  <p>✓ Real-time embedded firmware architectures</p>
+  <p>✓ Modular hardware–software integration systems</p>
+  <p>✓ Low-latency sensor processing pipelines</p>
+  <p>✓ Embedded display & UI systems</p>
+  <p>✓ Industrial communication frameworks</p>
+  <p>✓ Multi-protocol embedded systems integration</p>
+  <p>✓ Optimized firmware (performance + power)</p>
+  <p>✓ Scalable embedded system design</p>
+</section>
+
+<div class="container divider"></div>
+
+<!-- PROCESS -->
+<section class="container text-center">
+  <h3 class="section-title mb-4">How We Work</h3>
+
+  <p>Requirement → System Design → Firmware Development → Integration → Testing</p>
+</section>
+
+<div class="container divider"></div>
+
+<!-- CTA -->
+<section class="container">
+  <div class="cta text-center">
+    <h3>Let’s Build Something Reliable</h3>
+    <p class="muted-text">Embedded systems. Firmware. Industrial engineering solutions.</p>
+    <a href="#" class="btn btn-custom mt-2">Contact Us</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center mt-5 mb-4 muted-text">
+  © TACIV Enterprises
+</footer>
+
+</body>
+
+</html>

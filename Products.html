@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TACIV</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .detail-panel {
+      background: #f8f9fa;
+      padding: 2rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+    .product-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .tech-badge {
+      display: inline-block;
+      background: #0d6efd;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin: 3px;
+    }
+    .product-row:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand navbar-light bg-light">
+      <div class="container-fluid">
+        <img src="photos/tacivlogo1.png" alt="TACIV" width="150" height="50">
+        <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-4">
+          <li><a href="homepage.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container hero py-5">
+    <div class="text-center mb-5">
+      <h1>Products & Platforms</h1>
+      <p class="text-secondary">
+        Embedded solutions, reference platforms and engineering systems developed by TACIV.
+      </p>
+    </div>
+
+    <div id="productContainer"></div>
+  </div>
+
+  <!-- FOOTER -->
+          <footer class="text-center mt-5 mb-4 muted-text">
+            © TACIV Enterprises
+          </footer>
+<script>
+const products = [
+  {
+    title: "Embedded Audio Platform",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    description: "Audio acquisition, processing and playback platform for embedded applications.",
+    features: ["Real-time audio acquisition", "DSP-ready architecture", "Low latency playback"],
+    technologies: ["STM32", "DMA", "ADC", "DAC"],
+    applications: ["Voice systems", "Smart devices", "Monitoring systems"]
+  },
+  {
+    title: "RFID Tracking Platform",
+    image: "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+    description: "RFID-based identification and asset tracking solution.",
+    features: ["Asset tracking", "RFID integration", "Data logging"],
+    technologies: ["STM32", "RFID", "UART"],
+    applications: ["Inventory management", "Asset tracking", "Industrial systems"]
+  }
+];
+
+// Render only 2 sections, alternating left/right
+const container = document.getElementById("productContainer");
+
+products.slice(0, 2).forEach((p, i) => {
+  container.innerHTML += `
+    <div class="row align-items-center product-row g-4">
+      <div class="col-md-6">
+        <img src="${p.image}" class="product-image" alt="${p.title}">
+      </div>
+      <div class="col-md-6">
+        <div class="detail-panel">
+          <h2>${p.title}</h2>
+          <p class="text-secondary">${p.description}</p>
+          
+          <h5>Key Features</h5>
+          <ul>${p.features.map(f => `<li>${f}</li>`).join('')}</ul>
+          
+          <h5>Technologies</h5>
+          <div>${p.technologies.map(t => `<span class="tech-badge">${t}</span>`).join('')}</div>
+          
+          <h5>Applications</h5>
+          <ul>${p.applications.map(a => `<li>${a}</li>`).join('')}</ul>
+          
+          <button class="btn btn-primary mt-3">Request Information</button>
+        </div>
+      </div>
+    </div>
+  `;
+});
+</script>
+</body>
+</html>
